@@ -12,6 +12,7 @@ import cpw.mods.fml.common.event.FMLPreInitializationEvent;
     version = Tags.VERSION,
     name = "Podzol",
     acceptedMinecraftVersions = "[1.7.10]",
+    dependencies = "required-after:unimixins",
     guiFactory = "com.ntnewhorizons.podzol.PodzolGuiFactory")
 public class Podzol {
 
